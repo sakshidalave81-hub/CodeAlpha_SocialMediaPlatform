@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Connectly | Social Media</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar"><div class="brand">✦ Connectly</div><div id="navUser">Your little social space</div><button id="logoutBtn" class="hidden">Log out</button></header>
+<main class="layout">
+<section id="authPanel" class="card auth">
+<h1>Welcome to Connectly</h1><p class="muted">Connect, share and keep in touch.</p>
+<div class="tabs"><button class="tab active" data-mode="login">Login</button><button class="tab" data-mode="register">Register</button></div>
+<form id="authForm"><input id="username" placeholder="Username" class="hidden"><input id="email" type="email" placeholder="Email" required><input id="password" type="password" placeholder="Password (minimum 6 characters)" required><button class="primary" type="submit" id="authSubmit">Login</button></form><p id="authMessage" class="message"></p>
+</section>
+<div id="appPanel" class="hidden">
+<aside class="card profile"><h2>Your profile</h2><h3 id="profileName"></h3><textarea id="bio" maxlength="160" placeholder="Write a short bio..."></textarea><button id="saveBio" class="secondary">Save bio</button><p id="profileMessage" class="message"></p><h3>People to follow</h3><div id="usersList"></div></aside>
+<section class="feed">
+<div class="card composer"><h2>Share an update</h2><textarea id="postContent" maxlength="500" placeholder="What would you like to share?"></textarea><button id="publishBtn" class="primary">Publish post</button><p id="postMessage" class="message"></p></div>
+<h2 class="feedTitle">Your home feed</h2><div id="feedList"></div>
+</section>
+</div>
+</main>
+<script src="app.js"></script>
+</body></html>
